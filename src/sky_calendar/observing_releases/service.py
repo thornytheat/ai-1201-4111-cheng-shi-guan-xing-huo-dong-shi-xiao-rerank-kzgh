@@ -85,6 +85,7 @@ class TelescopeSessionRegister:
     def decide(self, night_observing_need, session_request_body, evaluate_session):
         session_payload = session_fingerprint(session_request_body)
         reader = night_observing_need.actor.owner_key
+        reschedule = night_observing_need.previous is not None
         with self.chain.open_session_transaction(append=True) as store:
             session_head = latest_session_release(store)
             if not session_head:
@@ -93,14 +94,32 @@ class TelescopeSessionRegister:
             former = store.execute('SELECT principal,content,evaluated_head,statement FROM issued WHERE request=?',
                                    (night_observing_need.session_token,)).fetchone()
             if former is not None:
-                if former[:3] != (reader, session_payload, session_head):
+                if former[0] != reader:
+                    raise Rejected('receipt-not-owned', 'Another team issued the prior decision under this identifier', 403)
+                if former[1] != session_payload:
+                    raise Rejected('decision-id-in-use', 'The prior decision has different inputs or a different head', 409)
+                # A reschedule is one issued backfill order: retrying it after the
+                # catalog moves must return the same order, not open a new one.
+                if not reschedule and former[2] != session_head:
                     raise Rejected('decision-id-in-use', 'The prior decision has different inputs or a different head', 409)
                 return decode(former[3])
             parent = None
-            if night_observing_need.previous is not None:
-                previous = store.execute('SELECT statement FROM issued WHERE request=? AND principal=?',
-                                         (night_observing_need.previous, reader)).fetchone()
-                parent = decode(previous[0]) if previous else None
+            if reschedule:
+                previous = store.execute('SELECT principal,statement FROM issued WHERE request=?',
+                                         (night_observing_need.previous,)).fetchone()
+                if previous is None:
+                    previous = store.execute(
+                        'SELECT issued.principal,issued.statement FROM issued_receipts'
+                        ' JOIN issued ON issued.request=issued_receipts.request WHERE issued_receipts.receipt=?',
+                        (night_observing_need.previous,)).fetchone()
+                if previous is None:
+                    raise Rejected('unknown-receipt', 'No issued observing receipt matches the previous request', 404)
+                if previous[0] != reader:
+                    raise Rejected('receipt-not-owned', 'Another team issued the previous observing receipt', 403)
+                parent = decode(previous[1])
             statement = evaluate_session(load_session_release(store, session_version, session_head), None, parent)
             store.execute('INSERT INTO issued VALUES (?,?,?,?,?)', (night_observing_need.session_token, reader, session_payload, session_head, encode(statement)))
+            receipt = statement.get('receipt')
+            if isinstance(receipt, str) and receipt:
+                store.execute('INSERT OR IGNORE INTO issued_receipts VALUES (?,?)', (receipt, night_observing_need.session_token))
         return statement

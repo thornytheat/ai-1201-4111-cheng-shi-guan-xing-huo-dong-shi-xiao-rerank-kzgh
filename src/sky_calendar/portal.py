@@ -8,7 +8,7 @@ from .viewing_routes.service import index_telescope_session, retrieve_telescope_
 from .twilight_slots.service import screen_telescope_sessions, visible_telescope_sessions 
 from .sky_decay.service import context_for_telescope_sessions 
 from .astronomy_mix.service import order_session_matches
-from .observing_sequence.service import write_observing_sequence
+from .observing_sequence.service import write_observing_sequence, write_backfill_order
 
 TITLE = '城市观星活动时效重排'
 PACKAGE = 'sky_calendar'
@@ -40,6 +40,9 @@ class TelescopeSessionDesk:
             if session_exclusions:
                 session_eligible_pool = replace(session_eligible_pool, session_rejections=session_eligible_pool.session_rejections | session_exclusions)
             contextual = context_for_telescope_sessions(session_eligible_pool.session_eligible, session_query, session_edition, traffic)
+            if prior_session_receipt is not None:
+                return write_backfill_order(session_edition, session_query, pool, session_eligible_pool,
+                                            contextual, prior_session_receipt)
             selected = order_session_matches(contextual, session_query, session_edition.session_rules)
             return write_observing_sequence(session_edition, session_query, pool, session_eligible_pool, contextual, selected)
 
