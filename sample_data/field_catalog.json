@@ -1,0 +1,571 @@
+{
+  "demo_roles": [
+    "public"
+  ],
+  "expected": {
+    "degraded": "check-cloud-cover",
+    "normal": "observation-sequenced",
+    "recovered": "observation-sequenced"
+  },
+  "incident": {
+    "base": 1,
+    "operation_id": "feed-incident",
+    "remove": [],
+    "upsert": [
+      {
+        "approach_minutes": 20.0,
+        "area": "hilltop",
+        "clear_sky_pct": 75.0,
+        "created_at": 1796088000,
+        "default_walk_m": 145,
+        "disruption_notice": {
+          "issued_at": 1796099400,
+          "probability": 1,
+          "telescope_session_live_until": 1796110800
+        },
+        "disruption_risk": 0.99,
+        "enrolled": 18,
+        "held": 3,
+        "id": "moon-hill-a",
+        "instrument_magnification": 74.0,
+        "light_adaptation_minutes": 12.0,
+        "location": [
+          125,
+          35
+        ],
+        "observatory_group": "field-log",
+        "plan_telescope_batch": "readings-1",
+        "plan_telescope_updated_at": 1796099930,
+        "recorded_at": 1796099700,
+        "registration_closes": 1796105400,
+        "registration_opens": 1796096400,
+        "seats": 30,
+        "session_caption": "Moon Viewing · 山顶上弦月",
+        "session_state": "open",
+        "starts_at": 1796106300,
+        "telescope_session_facets": [
+          "moon viewing",
+          "accessible",
+          "walk-up"
+        ],
+        "telescope_session_group": "central-series",
+        "telescope_session_live_from": 1796013600,
+        "telescope_session_live_until": 1796121600,
+        "telescope_session_publisher": "operations",
+        "telescope_session_terms": [
+          "moon viewing",
+          "moom viewing"
+        ],
+        "viewing_audiences": [
+          "community",
+          "family"
+        ],
+        "viewing_target": "sky_calendar-office"
+      },
+      {
+        "approach_minutes": 28.0,
+        "area": "hilltop",
+        "clear_sky_pct": 76.25,
+        "created_at": 1796088000,
+        "default_walk_m": 255,
+        "disruption_notice": {
+          "issued_at": 1796099400,
+          "probability": 1,
+          "telescope_session_live_until": 1796110800
+        },
+        "disruption_risk": 0.99,
+        "enrolled": 19,
+        "held": 3,
+        "id": "moon-hill-b",
+        "instrument_magnification": 85.3,
+        "light_adaptation_minutes": 14.4,
+        "location": [
+          195,
+          65
+        ],
+        "observatory_group": "publisher-register",
+        "plan_telescope_batch": "readings-1",
+        "plan_telescope_updated_at": 1796099890,
+        "recorded_at": 1796099560,
+        "registration_closes": 1796105400,
+        "registration_opens": 1796096400,
+        "seats": 30,
+        "session_caption": "Moon Viewing · 双筒望远镜场",
+        "session_state": "open",
+        "starts_at": 1796106600,
+        "telescope_session_facets": [
+          "moon viewing",
+          "accessible",
+          "walk-up"
+        ],
+        "telescope_session_group": "central-series",
+        "telescope_session_live_from": 1796013600,
+        "telescope_session_live_until": 1796121600,
+        "telescope_session_publisher": "operations",
+        "telescope_session_terms": [
+          "moon viewing",
+          "moom viewing"
+        ],
+        "viewing_audiences": [
+          "community",
+          "family"
+        ],
+        "viewing_target": "sky_calendar-satellite"
+      },
+      {
+        "approach_minutes": 36.0,
+        "area": "hilltop",
+        "clear_sky_pct": 77.5,
+        "created_at": 1796099100,
+        "default_walk_m": 365,
+        "disruption_notice": {
+          "issued_at": 1796099400,
+          "probability": 1,
+          "telescope_session_live_until": 1796110800
+        },
+        "disruption_risk": 0.99,
+        "enrolled": 20,
+        "held": 3,
+        "id": "crater-night",
+        "instrument_magnification": 96.6,
+        "light_adaptation_minutes": 16.8,
+        "location": [
+          265,
+          95
+        ],
+        "observatory_group": "field-log",
+        "plan_telescope_batch": "readings-2",
+        "plan_telescope_updated_at": 1796099850,
+        "recorded_at": 1796099420,
+        "registration_closes": 1796105400,
+        "registration_opens": 1796096400,
+        "seats": 30,
+        "session_caption": "Moon Viewing · 新场月面环形山",
+        "session_state": "open",
+        "starts_at": 1796106900,
+        "telescope_session_facets": [
+          "moon viewing",
+          "accessible",
+          "walk-up"
+        ],
+        "telescope_session_group": "crater-night",
+        "telescope_session_live_from": 1796013600,
+        "telescope_session_live_until": 1796121600,
+        "telescope_session_publisher": "operations",
+        "telescope_session_terms": [
+          "moon viewing",
+          "moom viewing"
+        ],
+        "viewing_audiences": [
+          "community",
+          "family"
+        ],
+        "viewing_target": "sky_calendar-office"
+      },
+      {
+        "approach_minutes": 44.0,
+        "area": "rooftop",
+        "clear_sky_pct": 78.75,
+        "created_at": 1796088000,
+        "default_walk_m": 475,
+        "disruption_notice": {
+          "issued_at": 1796099400,
+          "probability": 1,
+          "telescope_session_live_until": 1796110800
+        },
+        "disruption_risk": 0.99,
+        "enrolled": 21,
+        "held": 3,
+        "id": "rooftop-plan",
+        "instrument_magnification": 107.9,
+        "light_adaptation_minutes": 19.2,
+        "location": [
+          335,
+          125
+        ],
+        "observatory_group": "publisher-register",
+        "plan_telescope_batch": "readings-2",
+        "plan_telescope_updated_at": 1796099810,
+        "recorded_at": 1796099280,
+        "registration_closes": 1796105400,
+        "registration_opens": 1796096400,
+        "seats": 30,
+        "session_caption": "Moon Viewing · 屋顶观星备选",
+        "session_state": "open",
+        "starts_at": 1796107200,
+        "telescope_session_facets": [
+          "moon viewing",
+          "accessible",
+          "walk-up"
+        ],
+        "telescope_session_group": "rooftop-plan",
+        "telescope_session_live_from": 1796013600,
+        "telescope_session_live_until": 1796121600,
+        "telescope_session_publisher": "operations",
+        "telescope_session_terms": [
+          "moon viewing",
+          "moom viewing"
+        ],
+        "viewing_audiences": [
+          "community",
+          "family"
+        ],
+        "viewing_target": "sky_calendar-satellite"
+      },
+      {
+        "approach_minutes": 52.0,
+        "area": "hilltop",
+        "clear_sky_pct": 80.0,
+        "created_at": 1796088000,
+        "default_walk_m": 585,
+        "disruption_notice": {
+          "issued_at": 1796099400,
+          "probability": 1,
+          "telescope_session_live_until": 1796110800
+        },
+        "disruption_risk": 0.99,
+        "enrolled": 22,
+        "held": 3,
+        "id": "cloud-alert",
+        "instrument_magnification": 119.2,
+        "light_adaptation_minutes": 21.6,
+        "location": [
+          405,
+          155
+        ],
+        "observatory_group": "field-log",
+        "plan_telescope_batch": "readings-3",
+        "plan_telescope_updated_at": 1796099770,
+        "recorded_at": 1796099140,
+        "registration_closes": 1796105400,
+        "registration_opens": 1796096400,
+        "seats": 30,
+        "session_caption": "Moon Viewing · 云层告警场次",
+        "session_state": "open",
+        "starts_at": 1796107500,
+        "telescope_session_facets": [
+          "moon viewing",
+          "accessible",
+          "walk-up"
+        ],
+        "telescope_session_group": "cloud-alert",
+        "telescope_session_live_from": 1796013600,
+        "telescope_session_live_until": 1796121600,
+        "telescope_session_publisher": "operations",
+        "telescope_session_terms": [
+          "moon viewing",
+          "moom viewing"
+        ],
+        "viewing_audiences": [
+          "community",
+          "family"
+        ],
+        "viewing_target": "sky_calendar-office"
+      }
+    ]
+  },
+  "initial": {
+    "base": 0,
+    "operation_id": "initial-catalog",
+    "settings": {
+      "forecast_age": 1800,
+      "freshness_half_life": 4800,
+      "max_family": 1,
+      "maximum_disruption": 0.65,
+      "minimum_coverage": 0.5,
+      "minimum_notice_minutes": 20,
+      "newcomer_window": 3600,
+      "night_observing_need_aliases": {
+        "lunar scope": "moon viewing",
+        "moom viewing": "moon viewing",
+        "moonwatch": "moon viewing"
+      },
+      "plan_telescope_sources": [
+        "field-log",
+        "publisher-register"
+      ],
+      "plan_telescope_stations": [
+        "sky_calendar-office",
+        "sky_calendar-satellite"
+      ],
+      "recall_limit": 100,
+      "reserve_new": 1,
+      "schedule_handoff_directory": {
+        "default": {
+          "action": "Review the held records before proceeding.",
+          "team": "Sky Calendar"
+        }
+      },
+      "site_coverage": [
+        "hilltop",
+        "rooftop"
+      ],
+      "site_default": "hilltop"
+    },
+    "upsert": [
+      {
+        "approach_minutes": 20.0,
+        "area": "hilltop",
+        "clear_sky_pct": 75.0,
+        "created_at": 1796088000,
+        "default_walk_m": 145,
+        "disruption_notice": {
+          "issued_at": 1796099400,
+          "probability": 0.15,
+          "telescope_session_live_until": 1796110800
+        },
+        "disruption_risk": 0.09,
+        "enrolled": 18,
+        "held": 3,
+        "id": "moon-hill-a",
+        "instrument_magnification": 74.0,
+        "light_adaptation_minutes": 12.0,
+        "location": [
+          125,
+          35
+        ],
+        "observatory_group": "field-log",
+        "plan_telescope_batch": "readings-1",
+        "plan_telescope_updated_at": 1796099930,
+        "recorded_at": 1796099700,
+        "registration_closes": 1796105400,
+        "registration_opens": 1796096400,
+        "seats": 30,
+        "session_caption": "Moon Viewing · 山顶上弦月",
+        "session_state": "open",
+        "starts_at": 1796106300,
+        "telescope_session_facets": [
+          "moon viewing",
+          "accessible",
+          "walk-up"
+        ],
+        "telescope_session_group": "central-series",
+        "telescope_session_live_from": 1796013600,
+        "telescope_session_live_until": 1796121600,
+        "telescope_session_publisher": "operations",
+        "telescope_session_terms": [
+          "moon viewing",
+          "moom viewing"
+        ],
+        "viewing_audiences": [
+          "community",
+          "family"
+        ],
+        "viewing_target": "sky_calendar-office"
+      },
+      {
+        "approach_minutes": 28.0,
+        "area": "hilltop",
+        "clear_sky_pct": 76.25,
+        "created_at": 1796088000,
+        "default_walk_m": 255,
+        "disruption_notice": {
+          "issued_at": 1796099400,
+          "probability": 0.2,
+          "telescope_session_live_until": 1796110800
+        },
+        "disruption_risk": 0.14,
+        "enrolled": 19,
+        "held": 3,
+        "id": "moon-hill-b",
+        "instrument_magnification": 85.3,
+        "light_adaptation_minutes": 14.4,
+        "location": [
+          195,
+          65
+        ],
+        "observatory_group": "publisher-register",
+        "plan_telescope_batch": "readings-1",
+        "plan_telescope_updated_at": 1796099890,
+        "recorded_at": 1796099560,
+        "registration_closes": 1796105400,
+        "registration_opens": 1796096400,
+        "seats": 30,
+        "session_caption": "Moon Viewing · 双筒望远镜场",
+        "session_state": "open",
+        "starts_at": 1796106600,
+        "telescope_session_facets": [
+          "moon viewing",
+          "accessible",
+          "walk-up"
+        ],
+        "telescope_session_group": "central-series",
+        "telescope_session_live_from": 1796013600,
+        "telescope_session_live_until": 1796121600,
+        "telescope_session_publisher": "operations",
+        "telescope_session_terms": [
+          "moon viewing",
+          "moom viewing"
+        ],
+        "viewing_audiences": [
+          "community",
+          "family"
+        ],
+        "viewing_target": "sky_calendar-satellite"
+      },
+      {
+        "approach_minutes": 36.0,
+        "area": "hilltop",
+        "clear_sky_pct": 77.5,
+        "created_at": 1796099100,
+        "default_walk_m": 365,
+        "disruption_notice": {
+          "issued_at": 1796099400,
+          "probability": 0.25,
+          "telescope_session_live_until": 1796110800
+        },
+        "disruption_risk": 0.19,
+        "enrolled": 20,
+        "held": 3,
+        "id": "crater-night",
+        "instrument_magnification": 96.6,
+        "light_adaptation_minutes": 16.8,
+        "location": [
+          265,
+          95
+        ],
+        "observatory_group": "field-log",
+        "plan_telescope_batch": "readings-2",
+        "plan_telescope_updated_at": 1796099850,
+        "recorded_at": 1796099420,
+        "registration_closes": 1796105400,
+        "registration_opens": 1796096400,
+        "seats": 30,
+        "session_caption": "Moon Viewing · 新场月面环形山",
+        "session_state": "open",
+        "starts_at": 1796106900,
+        "telescope_session_facets": [
+          "moon viewing",
+          "accessible",
+          "walk-up"
+        ],
+        "telescope_session_group": "crater-night",
+        "telescope_session_live_from": 1796013600,
+        "telescope_session_live_until": 1796121600,
+        "telescope_session_publisher": "operations",
+        "telescope_session_terms": [
+          "moon viewing",
+          "moom viewing"
+        ],
+        "viewing_audiences": [
+          "community",
+          "family"
+        ],
+        "viewing_target": "sky_calendar-office"
+      },
+      {
+        "approach_minutes": 44.0,
+        "area": "rooftop",
+        "clear_sky_pct": 78.75,
+        "created_at": 1796088000,
+        "default_walk_m": 475,
+        "disruption_notice": {
+          "issued_at": 1796099400,
+          "probability": 0.3,
+          "telescope_session_live_until": 1796110800
+        },
+        "disruption_risk": 0.24,
+        "enrolled": 21,
+        "held": 3,
+        "id": "rooftop-plan",
+        "instrument_magnification": 107.9,
+        "light_adaptation_minutes": 19.2,
+        "location": [
+          335,
+          125
+        ],
+        "observatory_group": "publisher-register",
+        "plan_telescope_batch": "readings-2",
+        "plan_telescope_updated_at": 1796099810,
+        "recorded_at": 1796099280,
+        "registration_closes": 1796105400,
+        "registration_opens": 1796096400,
+        "seats": 30,
+        "session_caption": "Moon Viewing · 屋顶观星备选",
+        "session_state": "open",
+        "starts_at": 1796107200,
+        "telescope_session_facets": [
+          "moon viewing",
+          "accessible",
+          "walk-up"
+        ],
+        "telescope_session_group": "rooftop-plan",
+        "telescope_session_live_from": 1796013600,
+        "telescope_session_live_until": 1796121600,
+        "telescope_session_publisher": "operations",
+        "telescope_session_terms": [
+          "moon viewing",
+          "moom viewing"
+        ],
+        "viewing_audiences": [
+          "community",
+          "family"
+        ],
+        "viewing_target": "sky_calendar-satellite"
+      },
+      {
+        "approach_minutes": 52.0,
+        "area": "hilltop",
+        "clear_sky_pct": 80.0,
+        "created_at": 1796088000,
+        "default_walk_m": 585,
+        "disruption_notice": {
+          "issued_at": 1796099400,
+          "probability": 1,
+          "telescope_session_live_until": 1796110800
+        },
+        "disruption_risk": 0.95,
+        "enrolled": 22,
+        "held": 3,
+        "id": "cloud-alert",
+        "instrument_magnification": 119.2,
+        "light_adaptation_minutes": 21.6,
+        "location": [
+          405,
+          155
+        ],
+        "observatory_group": "field-log",
+        "plan_telescope_batch": "readings-3",
+        "plan_telescope_updated_at": 1796099770,
+        "recorded_at": 1796099140,
+        "registration_closes": 1796105400,
+        "registration_opens": 1796096400,
+        "seats": 30,
+        "session_caption": "Moon Viewing · 云层告警场次",
+        "session_state": "open",
+        "starts_at": 1796107500,
+        "telescope_session_facets": [
+          "moon viewing",
+          "accessible",
+          "walk-up"
+        ],
+        "telescope_session_group": "cloud-alert",
+        "telescope_session_live_from": 1796013600,
+        "telescope_session_live_until": 1796121600,
+        "telescope_session_publisher": "operations",
+        "telescope_session_terms": [
+          "moon viewing",
+          "moom viewing"
+        ],
+        "viewing_audiences": [
+          "community",
+          "family"
+        ],
+        "viewing_target": "sky_calendar-office"
+      }
+    ]
+  },
+  "request": {
+    "at": 1796100000,
+    "limit": 6,
+    "options": {
+      "audience": "community",
+      "origin": [
+        90,
+        20
+      ],
+      "site": "hilltop"
+    },
+    "query": "moom viewing"
+  }
+}
